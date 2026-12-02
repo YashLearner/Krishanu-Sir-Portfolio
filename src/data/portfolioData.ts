@@ -41,8 +41,8 @@ export const portfolioData: PortfolioData = {
     ],
     "bio": "I build AI agents, custom CRMs and automations for work that keeps piling up: following up with leads, answering customer questions and keeping business records organised. My background in cybersecurity shapes how I approach the data and access these systems need.",
     "ctaPrimary": {
-      "label": "Discuss a project",
-      "href": "https://www.linkedin.com/in/krishanu-kaundilya/"
+      "label": " Book Consultancy",
+      "href": "https://coredhristi.com/book-appointment"
     },
     "profileImage": {
       "src": "/Images/Sir image.jpg",
@@ -99,7 +99,7 @@ export const portfolioData: PortfolioData = {
       "Today, I'm building CoreDhristi, an AI marketplace, and CoreD, its AI and IT solutions arm. CoreD focuses on cloud, AI and cybersecurity. The two bring together my interests in software, product development and security."
     ],
     "image": {
-      "src": "/Images/founder-about-restored.png",
+      "src": "/Images/SirImage.png",
       "alt": "Krishanu Kaundilya in a charcoal suit, founder of CoreDhristi and CoreD",
       "width": 1005,
       "height": 1565

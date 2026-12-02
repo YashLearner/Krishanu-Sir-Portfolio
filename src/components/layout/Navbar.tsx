@@ -160,7 +160,7 @@ export function Navbar() {
           {/* Desktop Right CTA Button: {hero.ctaPrimary.label} */}
           <div className="hidden lg:flex items-center shrink-0">
             <Button
-              href="https://www.linkedin.com/in/krishanu-kaundilya/"
+              href="https://coredhristi.com/book-appointment"
               target="_blank"
               rel="noopener noreferrer"
               variant="primary"
